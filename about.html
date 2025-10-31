@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ePay4U - Our Mission</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            background-color: #030712;
+        }
+        .glow-bg {
+            position: relative;
+            background-color: #111827;
+            overflow: hidden;
+        }
+        .glow-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: 
+                radial-gradient(600px circle at 15% 50%, rgba(249, 115, 22, 0.15), transparent 70%),
+                radial-gradient(800px circle at 85% 30%, rgba(59, 130, 246, 0.1), transparent 70%);
+            animation: animate-glow 20s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        @keyframes animate-glow {
+            0% { transform: scale(1) translate(0, 0); opacity: 0.7; }
+            50% { transform: scale(1.2) translate(20px, -20px); opacity: 1; }
+            100% { transform: scale(1) translate(0, 0); opacity: 0.7; }
+        }
+
+        .professional-card {
+            background-color: rgba(17, 24, 39, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+        .professional-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border-color: rgba(249, 115, 22, 0.6);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header -->
+    <header class="bg-gray-900/70 backdrop-blur-lg sticky top-0 z-50 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl font-bold text-white transition-transform hover:scale-105">ePay<span class="text-orange-500">4U</span></a>
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-orange-500 font-semibold border-b-2 border-orange-500 pb-1">About Us</a>
+                    <a href="features.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Features</a>
+                    <a href="mobile-app.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Mobile App</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Contact</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                     <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2 bg-gray-900/90">
+            <a href="index.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Home</a>
+            <a href="about.html" class="block text-orange-500 font-semibold py-2">About Us</a>
+            <a href="features.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Features</a>
+            <a href="mobile-app.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Mobile App</a>
+            <a href="contact.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="glow-bg py-20 md:py-28">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">Our Mission</h1>
+                <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">To make cryptocurrency accessible, transparent, and secure for everyone by building a platform on the foundations of trust and innovation.</p>
+            </div>
+        </section>
+
+        <!-- About Content Section -->
+        <section class="py-24 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="max-w-5xl mx-auto">
+                    <div class="professional-card flex flex-col md:flex-row items-center gap-12 p-8 md:p-12 rounded-3xl">
+                        <div class="md:w-1/2">
+                            <img src="https://placehold.co/600x400/111827/f97316?text=Our+Vision" alt="ePay4U Vision" class="rounded-2xl shadow-2xl">
+                        </div>
+                        <div class="md:w-1/2">
+                            <h2 class="text-3xl font-bold text-white mb-4">Empowering Financial Freedom</h2>
+                            <p class="text-gray-400 mb-4 leading-relaxed">
+                                ePay4U is a next-generation digital marketplace designed for individuals, traders, and institutions. Built with security and ease of use at its core, we aim to empower users at every skill level to participate in the future of finance.
+                            </p>
+                             <p class="text-gray-400 leading-relaxed">
+                                By combining cutting-edge blockchain technology and a customer-first approach, ePay4U makes cryptocurrency trading accessible, transparent, and secure for a global audience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-24 text-lg text-gray-300 space-y-8 leading-relaxed max-w-4xl mx-auto text-center">
+                        <h3 class="text-3xl font-bold text-white">Why We Started</h3>
+                        <p>
+                           We saw a need for a crypto exchange that prioritizes user security without sacrificing performance or accessibility. In a rapidly evolving digital economy, traders need a platform they can trust. ePay4U was built to be that platform—delivering real-time market data, advanced tools, and high-liquidity order books to ensure smooth, cost-effective trading.
+                        </p>
+                        <p>
+                           Whether you are exploring digital assets for the first time or managing complex portfolios, ePay4U provides the tools and trust needed to participate confidently in the crypto economy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-white/10">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-white">ePay<span class="text-orange-500">4U</span></a>
+                    <p class="text-gray-400 mt-4 max-w-xs">The professional cryptocurrency exchange for everyone.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white tracking-wider">Company</h4>
+                    <div class="mt-4 space-y-2">
+                        <a href="about.html" class="block text-gray-400 hover:text-orange-500 transition-colors">About Us</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Careers</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Press</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white tracking-wider">Legal</h4>
+                    <div class="mt-4 space-y-2">
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Privacy Policy</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Terms of Service</a>
+                    </div>
+                </div>
+                 <div>
+                    <h4 class="font-semibold text-white tracking-wider">Follow Us</h4>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="twitter" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="facebook" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="linkedin" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-white/10 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 ePay4U. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

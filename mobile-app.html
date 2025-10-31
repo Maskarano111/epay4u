@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App - ePay4U</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            background-color: #030712;
+        }
+        .glow-bg {
+            position: relative;
+            background-color: #111827;
+            overflow: hidden;
+        }
+        .glow-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: 
+                radial-gradient(600px circle at 15% 50%, rgba(249, 115, 22, 0.15), transparent 70%),
+                radial-gradient(800px circle at 85% 30%, rgba(59, 130, 246, 0.1), transparent 70%);
+            animation: animate-glow 20s ease-in-out infinite;
+            will-change: transform;
+        }
+
+        @keyframes animate-glow {
+            0% { transform: scale(1) translate(0, 0); opacity: 0.7; }
+            50% { transform: scale(1.2) translate(-20px, 20px); opacity: 1; }
+            100% { transform: scale(1) translate(0, 0); opacity: 0.7; }
+        }
+
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .professional-card {
+            background-color: rgba(17, 24, 39, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header -->
+    <header class="bg-gray-900/70 backdrop-blur-lg sticky top-0 z-50 border-b border-white/10">
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="index.html" class="text-2xl font-bold text-white transition-transform hover:scale-105">ePay<span class="text-orange-500">4U</span></a>
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">About Us</a>
+                    <a href="features.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Features</a>
+                    <a href="mobile-app.html" class="text-orange-500 font-semibold border-b-2 border-orange-500 pb-1">Mobile App</a>
+                    <a href="contact.html" class="text-gray-300 hover:text-orange-500 transition-colors duration-300">Contact</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                     <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2 bg-gray-900/90">
+            <a href="index.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Home</a>
+            <a href="about.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">About Us</a>
+            <a href="features.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Features</a>
+            <a href="mobile-app.html" class="block text-orange-500 font-semibold py-2">Mobile App</a>
+            <a href="contact.html" class="block text-gray-300 hover:text-orange-500 transition-colors duration-300 py-2">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="glow-bg flex items-center justify-center min-h-[85vh]">
+        <div class="container mx-auto px-6 text-center py-20">
+            <div class="professional-card max-w-4xl mx-auto rounded-3xl p-8 md:p-16 shadow-2xl">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-tight mb-4">
+                    Our Mobile App is <br class="hidden md:block"> <span class="text-orange-500">Coming Soon</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">
+                    Get ready to trade anytime, anywhere. Our dedicated mobile app for iOS and Android will bring the full power of the ePay4U exchange to your fingertips.
+                </p>
+
+                <!-- WhatsApp Trading Section -->
+                <div class="mb-8">
+                    <p class="text-lg text-gray-300 mb-4">
+                        For now, you can trade with us directly on WhatsApp.
+                    </p>
+                    <a href="https://wa.me/233201026580" target="_blank" class="inline-flex items-center justify-center gap-3 cta-button text-white font-bold py-3 px-8 rounded-lg" style="background: linear-gradient(45deg, #25D366, #128C7E); box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.98 2.76 15.94 3.86 17.58L2 22L6.56 20.12C8.12 21.13 10 21.71 11.96 21.71H12.03C17.5 21.71 21.95 17.26 21.95 11.8C21.95 9.28 20.93 6.9 19.19 5.16C17.45 3.42 15.07 2 12.04 2ZM12.04 20.26H11.97C10.21 20.26 8.52 19.68 7.11 18.66L6.78 18.44L3.83 19.27L4.68 16.4L4.44 16.06C3.33 14.54 2.73 12.78 2.73 10.91C2.73 7 7.02 2.6 12.04 2.6C14.49 2.6 16.71 3.55 18.39 5.23C20.07 6.91 21.02 9.13 21.02 11.58C21.02 16.6 17.01 20.26 12.04 20.26ZM16.33 13.94C16.08 13.82 14.89 13.25 14.67 13.17C14.46 13.09 14.31 13.05 14.15 13.28C14 13.52 13.48 14.13 13.34 14.29C13.2 14.45 13.07 14.47 12.82 14.35C12.57 14.23 11.92 14 11.05 13.23C10.39 12.63 9.94 11.94 9.83 11.75C9.71 11.56 9.83 11.45 9.94 11.34C10.04 11.23 10.18 11.05 10.31 10.9C10.43 10.76 10.47 10.63 10.55 10.48C10.63 10.32 10.59 10.19 10.51 10.04C10.43 9.88 9.94 8.7 9.75 8.23C9.56 7.76 9.38 7.82 9.24 7.81H9.09C8.94 7.81 8.7 7.85 8.52 8.09C8.34 8.32 7.81 8.82 7.81 9.94C7.81 11.06 8.56 12.12 8.68 12.28C8.8 12.44 10.59 15.17 13.27 16.3C15.95 17.43 15.95 16.94 16.42 16.89C16.88 16.84 17.96 16.24 18.15 15.67C18.34 15.1 18.34 14.63 18.26 14.51C18.18 14.39 18 14.35 17.75 14.23C17.5 14.11 16.57 14.06 16.33 13.94Z"></path></svg>
+                        <span>Trade on WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Divider -->
+                <div class="relative flex py-5 items-center">
+                    <div class="flex-grow border-t border-gray-700"></div>
+                    <span class="flex-shrink mx-4 text-gray-400 uppercase text-sm font-semibold">Or</span>
+                    <div class="flex-grow border-t border-gray-700"></div>
+                </div>
+                
+                <!-- Email Subscription Form -->
+                <div>
+                     <p class="text-lg text-gray-300 mb-4">Join the waitlist to get notified the moment the app launches.</p>
+                     <form action="#" method="POST" class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+                        <input type="email" name="email" id="email" placeholder="Enter your email address" required class="w-full bg-gray-800 border-gray-600 rounded-lg shadow-sm py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent" autocomplete="email">
+                        <button type="submit" class="cta-button text-white font-bold py-3 px-8 rounded-lg" style="background: linear-gradient(45deg, #f97316, #ea580c); box-shadow: 0 10px 20px rgba(249, 115, 22, 0.2);">
+                            Notify Me
+                        </button>
+                     </form>
+                     <p class="text-xs text-gray-500 mt-4">We respect your privacy. No spam.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-white/10">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-white">ePay<span class="text-orange-500">4U</span></a>
+                    <p class="text-gray-400 mt-4 max-w-xs">The professional cryptocurrency exchange for everyone.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white tracking-wider">Company</h4>
+                    <div class="mt-4 space-y-2">
+                        <a href="about.html" class="block text-gray-400 hover:text-orange-500 transition-colors">About Us</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Careers</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Press</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white tracking-wider">Legal</h4>
+                    <div class="mt-4 space-y-2">
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Privacy Policy</a>
+                        <a href="#" class="block text-gray-400 hover:text-orange-500 transition-colors">Terms of Service</a>
+                    </div>
+                </div>
+                 <div>
+                    <h4 class="font-semibold text-white tracking-wider">Follow Us</h4>
+                    <div class="mt-4 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="twitter" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="facebook" class="w-6 h-6"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors"><i data-feather="linkedin" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-white/10 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 ePay4U. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
+
